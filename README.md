@@ -38,15 +38,4 @@ A telecom company needs to predict which customers are most likely to cancel the
 
 ---
 
-## LinkedIn Post Draft
-🚀 **Just finished building an end-to-end Customer Churn Prediction Model!** 🚀
 
-Understanding why customers leave is crucial for any subscription-based business. I recently worked with the IBM Telco dataset to predict churn using Logistic Regression and Random Forest. 
-
-One of the most interesting insights? Customers on month-to-month contracts are at a *drastically* higher risk of churning compared to those on 1- or 2-year contracts. Additionally, customers lacking tech support are much more likely to leave. 
-
-**Takeaway for the business:** Focus heavily on the first-year onboarding experience and consider bundling services like tech support to increase stickiness.
-
-You can check out the full Jupyter Notebook, EDA charts, and my methodology in my latest GitHub repo here: [Link to Repo]
-
-#MachineLearning #DataScience #DataAnalytics #CustomerChurn #Python #ScikitLearn
